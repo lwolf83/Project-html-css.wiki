@@ -19,19 +19,19 @@ contact.html -> Anatolie
 Répartition page : 
 <pre>
 &lt;head>
- <!-- meta (la) -->
+ &lt;!-- meta (la) -->
 &lt;/head>
 &lt;body>
 	&lt;header> 
-			<!-- menu de navigation (An) -> Accueil/bestiaire/Ajout d'un animal/contact + Search-->
+			&lt;!-- menu de navigation (An) -> Accueil/bestiaire/Ajout d'un animal/contact + Search-->
 	&lt;/header>
 
 	&lt;main>
-			<!-- carroussel (El) -> 3 images + barre de navigation-->
-			<!-- description (La)-->
+			&lt;!-- carroussel (El) -> 3 images + barre de navigation-->
+			&lt;!-- description (La)-->
 	&lt;/main>
 	&lt;footer>
-			<!-- footer (Je) Gauche : lien , droite : suivez nous -->
+			&lt;!-- footer (Je) Gauche : lien , droite : suivez nous -->
 	&lt;/footer>
 &lt;/body>
 
