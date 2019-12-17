@@ -17,23 +17,22 @@ contact.html -> Anatolie
 
 
 Répartition page : 
-<code>
-<!--
-<head>
- <!-- meta (la) -->
-</head>
-<body>
-	<header>
-			<!-- menu de navigation (An) -> Accueil/bestiaire/Ajout d'un animal/contact + Search-->
-	</header>
 
-	<main>
+-> head
+ <!-- meta (la) -->
+
+-> body
+	-> header
+			<!-- menu de navigation (An) -> Accueil/bestiaire/Ajout d'un animal/contact + Search-->
+	-> /header
+
+	-> main
 			<!-- carroussel (El) -> 3 images + barre de navigation-->
 			<!-- description (La)-->
-	</main>
-	<footer>
+	-> /main
+	-> footer
 			<!-- footer (Je) Gauche : lien , droite : suivez nous -->
-	</footer>
-</body>
--->
-</code>
+	-> /footer
+-> /body
+
+
