@@ -18,10 +18,10 @@ contact.html -> Anatolie
 
 Répartition page : 
 <pre>
--> head
+<head>
  <!-- meta (la) -->
-
--> body <br>
+</head>
+<body>
 	-> header <br>
 			<!-- menu de navigation (An) -> Accueil/bestiaire/Ajout d'un animal/contact + Search-->
 	-> /header
