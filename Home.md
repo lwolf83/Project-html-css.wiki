@@ -1,7 +1,7 @@
 # Projet HTML CSS pour la Wild Code School
 Promotion C# 2019
 
-Sujet : Bestiaire des animaux fantastiques
+Sujet : Bestiaire des animaux fantastiques<br>
 Langue : Anglais
 
 Framework : Bootstrap<br>
