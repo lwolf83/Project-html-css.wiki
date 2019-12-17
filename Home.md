@@ -1,22 +1,22 @@
-Projet HTML CSS pour la Wild Code School
+# Projet HTML CSS pour la Wild Code School
 Promotion C# 2019
 
 Sujet : Bestiaire des animaux fantastiques
 Langue : Anglais
 
-Framework : Bootstrap
+Framework : Bootstrap<br>
 Thème : violet/bleu
 
 Page à créer:
 
-index.html -> chacun un element de la page
-bestiare.html -> Elisa
-formulaire.html (proposition d'un nouvel animal fantastique) ->Laurent
-description-animal.html -> Jean
+index.html -> chacun un element de la page<br>
+bestiare.html -> Elisa<br>
+formulaire.html (proposition d'un nouvel animal fantastique) ->Laurent<br>
+description-animal.html -> Jean<br>
 contact.html -> Anatolie
 
 
-Répartition page : 
+Répartition page index : 
 <pre>
 &lt;head>
  &lt;!-- meta (la) -->
