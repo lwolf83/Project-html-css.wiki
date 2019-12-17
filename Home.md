@@ -18,6 +18,7 @@ contact.html -> Anatolie
 
 Répartition page : 
 <code>
+<!--
 <head>
  <!-- meta (la) -->
 </head>
@@ -34,4 +35,5 @@ Répartition page :
 			<!-- footer (Je) Gauche : lien , droite : suivez nous -->
 	</footer>
 </body>
+-->
 </code>
