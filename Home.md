@@ -18,7 +18,7 @@ contact.html -> Anatolie
 
 Répartition page : 
 <pre>
-<head>
+\<head\>
  <!-- meta (la) -->
 </head>
 <body>
