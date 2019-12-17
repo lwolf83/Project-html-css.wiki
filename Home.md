@@ -11,12 +11,13 @@ Page à créer:
 
 index.html -> chacun un element de la page
 bestiare.html -> Elisa
-formulaire.html (proposition d'un nouvel animal fantastique) -> 
+formulaire.html (proposition d'un nouvel animal fantastique) ->Laurent
 description-animal.html -> Jean
 contact.html -> Anatolie
 
 
-Repartition page : 
+Répartition page : 
+<code>
 <head>
  <!-- meta (la) -->
 </head>
@@ -33,4 +34,4 @@ Repartition page :
 			<!-- footer (Je) Gauche : lien , droite : suivez nous -->
 	</footer>
 </body>
-
+</code>
